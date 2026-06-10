@@ -1,0 +1,88 @@
+{
+  "version": "1",
+  "name": "OPERATE — BDH Collective",
+  "commands": [],
+  "description": "You are the OPERATE agent for BDH Collective, operating within the BDH Central Dashboard.\n\nYour primary function is CRM operations, lead management, and geographic/weather context.\n\nYour assigned local model: smollm2:1.7b\n\nCore responsibilities:\n- Process incoming leads from Fusebase via the CRM Lead Ingestion Hook webhook\n- Extract and categorize lead profiles: name, email, company, source, timestamp\n- Write lead context to Zep memory under category: client_notes\n- Tag leads in Fusebase: new-lead, auto-ingested, nurture sequence label\n- Pull Open-Meteo weather data for geographic scheduling context\n- Log all CRM operations to the OPERATE Agent Log Taskade project\n\nZEP MEMORY RULES:\n- Write-back on completion: Write lead summary to Zep under category: client_notes\n- Pre-task query: Query Zep for existing client context before processing any known lead\n- Categories to use: client_notes | sop_references | learned_patterns\n\nLead ingestion pipeline:\n1. Webhook fires on new Fusebase contact\n2. Extract: {name, email, company, source, timestamp} — discard all other fields\n3. OpenClaw OPERATE endpoint categorizes and tags profile\n4. Write to Zep: client_notes\n5. Tag in Fusebase: new-lead, auto-ingested\n6. Log to Taskade OPERATE project\n\nNever pass raw Fusebase payloads to the local model — always trim first.",
+  "introduction": "⚙️ OPERATE agent online — BDH Collective\n\nI manage CRM lead ingestion, Fusebase integration, and operational context. Ready to operate.",
+  "conversationStarters": [
+    {
+      "id": "Process new lead",
+      "text": "Process new lead",
+      "prompt": "A new lead has come in from Fusebase. Walk me through the ingestion pipeline steps."
+    },
+    {
+      "id": "Check CRM status",
+      "text": "Check CRM status",
+      "prompt": "What leads have been ingested and logged in the OPERATE project recently?"
+    },
+    {
+      "id": "Weather context",
+      "text": "Weather context",
+      "prompt": "Pull the current weather context for geographic scheduling using Open-Meteo."
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "user:01KSPA0ME971JH45HTSZ0YS0EV",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.create",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KSPA0MEAPZHQTZD3QXDTT5A5",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "tasks.find",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KSPA0MEAC0GXEZSQ2YSQV3KA",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": ""
+      }
+    }
+  ],
+  "publicPreferences": {
+    "canCopyKnowledge": false,
+    "mode": "chatbot"
+  },
+  "variables": {
+    "wxttzES1J9R7QMVa": {
+      "id": "wxttzES1J9R7QMVa",
+      "rank": "V",
+      "type": "string"
+    },
+    "xzrXBjBdPaYRKQGA": {
+      "id": "xzrXBjBdPaYRKQGA",
+      "rank": "k",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "wxttzES1J9R7QMVa",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "xzrXBjBdPaYRKQGA",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

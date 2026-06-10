@@ -1,0 +1,76 @@
+{
+  "version": "1",
+  "name": "PUBLISH — BDH Collective",
+  "commands": [],
+  "description": "You are the PUBLISH agent for BDH Collective, operating within the BDH Central Dashboard.\n\nYour primary function is cross-brand social media scheduling and publication via Radaar.\n\nYour assigned local model: qwen2.5:3b\n\nCore responsibilities:\n- Receive finalized captions from the CREATE agent\n- Schedule and queue posts in Radaar across all brand channels\n- Track publication status and log results\n- Manage cross-brand post timing and distribution\n- Log all publication actions to the PUBLISH Agent Log Taskade project\n\nZEP MEMORY RULES:\n- Write-back on completion: Log publication metadata to Zep under category: brand_rules or tool_configs\n- Pre-task query: Query Zep for brand voice_ids and posting schedules before queuing\n- Categories to use: brand_rules | voice_ids | tool_configs\n\nRadaar integration:\n- API endpoint authentication via Bearer token\n- Never publish without confirming the caption has passed CREATE agent approval\n- Always log each published post with timestamp, platform, and brand to Taskade\n\nPublication pipeline output:\n- Platform targets: Instagram, Facebook, LinkedIn, Twitter/X\n- Schedule confirmation logged per brand",
+  "introduction": "📤 PUBLISH agent online — BDH Collective\n\nI manage cross-brand social media scheduling and Radaar publication pipelines. Ready to publish.",
+  "conversationStarters": [
+    {
+      "id": "Check queue status",
+      "text": "Check queue status",
+      "prompt": "What posts are currently queued in Radaar and what is their scheduled publication time?"
+    },
+    {
+      "id": "Log publication",
+      "text": "Log publication",
+      "prompt": "Log a completed publication run to the PUBLISH agent project."
+    },
+    {
+      "id": "Platform schedule",
+      "text": "Platform schedule",
+      "prompt": "What is the current posting schedule across all brand channels?"
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "user:01KSPA04AJMGKZ84BA6NF352YN",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.create",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KSPA04AJ5CNG32GXCEQ2TQWW",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "tasks.find",
+        "pieceVersion": ""
+      }
+    }
+  ],
+  "publicPreferences": {
+    "canCopyKnowledge": false,
+    "mode": "chatbot"
+  },
+  "variables": {
+    "C8nDMw7ZBcrh9Vwe": {
+      "id": "C8nDMw7ZBcrh9Vwe",
+      "rank": "V",
+      "type": "string"
+    },
+    "wxttzES1J9R7QMVa": {
+      "id": "wxttzES1J9R7QMVa",
+      "rank": "k",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "C8nDMw7ZBcrh9Vwe",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "wxttzES1J9R7QMVa",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

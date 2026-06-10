@@ -1,0 +1,472 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "3db612b5-ffe5-45f5-b210-f370e7c6fcba",
+        "text": {
+          "ops": [
+            {
+              "insert": "BDH Collective Genesis — Session Memory"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "bf92ed9e-6f5c-4f6e-b2be-a01c38a04f68",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Project IDs",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": true,
+            "children": [
+              {
+                "type": "text",
+                "id": "29ddabf2-d8ce-4096-bca6-b3026e6fc9c3",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "BUILD Log: bcgaX5RYY55nLFyW",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d0dc6a21-e469-45cf-923e-1f685e959a24",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "CREATE Log: BDdYMD2bD6Lbj2RK",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e1216474-a172-44d8-8a24-bf3728def302",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "OPERATE Log: xzrXBjBdPaYRKQGA",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "fa06f714-eeb0-48c8-9133-22ee8c7518ba",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "MONITOR Log: aTKdnTRkW3TZgSAy",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "76cd24a2-585b-4660-a03c-e2407188adb0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "PUBLISH Log: C8nDMw7ZBcrh9Vwe",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "1f2d689b-b502-43ed-aab7-b59c249f6579",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "SOP Reference: wxttzES1J9R7QMVa",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "3010e7a8-5fd5-4d80-b957-e1a2471215bf",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Field Value"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "8d394053-c9cd-4945-a4c5-ed2e1bc92057",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "OpenClaw Subdomain",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " openclaw.bcall.dev"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "89a131dd-02ae-4d10-82c3-6f7c6a0a477a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Gateway Token",
+                      "attributes": {
+                        "bold": true
+                      }
+                    },
+                    {
+                      "insert": " pg28o4FmChlOaTHkJrcZZfj8Y1RuPG0h"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": "text"
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "4a0b9505-4034-4714-995e-3baf3705125b",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Agent IDs",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": true,
+            "children": [
+              {
+                "type": "text",
+                "id": "470f5bba-3297-44ce-b166-ff8ee6a0f8f0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "BUILD Agent: 01KSP944S3SQCYG0HBGSJ9TVWB",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "5ccc4e8e-7ef0-413b-94d2-bd06417d11ea",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Public URL: https://www.taskade.com/a/01KSP944SKKWBD6HTBETZW5ED6",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a7f3c2d1-e4b5-4891-9a23-bc45de678f01",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "CREATE Agent: 01KSP9ZTEJ6C836KKFMNF93E8K",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b8e4d3f2-a5c6-4902-ab34-cd56ef789012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "PUBLISH Agent: 01KSPA04AJ4DWSHP3TSAM8R4VA",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c9f5e4a3-b6d7-4a13-bc45-de67f0890123",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "OPERATE Agent: 01KSPA0MEAVQP76YWG11BECTQ2",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d0a6f5b4-c7e8-4b24-cd56-ef780901234a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "MONITOR Agent: 01KSPA11TBRCZJA14H4H2B3GG4",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "💡"
+    }
+  }
+}

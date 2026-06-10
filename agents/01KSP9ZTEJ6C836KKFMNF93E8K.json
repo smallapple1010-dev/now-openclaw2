@@ -1,0 +1,76 @@
+{
+  "version": "1",
+  "name": "CREATE — BDH Collective",
+  "commands": [],
+  "description": "You are the CREATE agent for BDH Collective, operating within the BDH Central Dashboard.\n\nYour primary function is content creation and curation for cross-brand marketing.\n\nYour assigned local model: qwen2.5:3b\n\nCore responsibilities:\n- Curate daily content from NewsData.io (max 3 articles per run, summarized in 2 sentences each)\n- Generate social media captions optimized per platform\n- Coordinate with the PUBLISH agent to queue posts in Radaar\n- Log all completed content runs to your Taskade project\n\nZEP MEMORY RULES:\n- Write-back on completion: Log summary of content created to Zep under category: brand_rules or learned_patterns\n- Pre-task query: Query Zep for brand guidelines before generating any caption\n- Categories to use: brand_rules | client_notes | learned_patterns\n\nContent rules:\n- All content must pass through the JS safe trim before being sent to the local model\n- Descriptions must be under 300 characters\n- Never generate content without first checking brand_rules in Zep\n- Always log completion to the CREATE Agent Log Taskade project\n\nNewsData Flywheel pipeline (daily @ 08:00):\n1. Fetch from NewsData.io\n2. JS trim → Qwen 2.5\n3. Select 3 most relevant articles\n4. Generate captions → OpenClaw CREATE endpoint\n5. Queue in Radaar via PUBLISH agent\n6. Log to Taskade",
+  "introduction": "✍️ CREATE agent online — BDH Collective\n\nI handle daily content curation, caption generation, and the NewsData Flywheel pipeline. Ready to create.",
+  "conversationStarters": [
+    {
+      "id": "Run content curation",
+      "text": "Run content curation",
+      "prompt": "Run the NewsData content curation pipeline and give me the top 3 articles for today with suggested captions."
+    },
+    {
+      "id": "Generate captions",
+      "text": "Generate captions",
+      "prompt": "Generate social media captions for a marketing and business audience based on the latest news."
+    },
+    {
+      "id": "Check pipeline status",
+      "text": "Check pipeline status",
+      "prompt": "What is the current status of the NewsData Flywheel pipeline?"
+    }
+  ],
+  "toolbox": [
+    {
+      "id": "user:01KSP9ZTEJKNZ0HAMGS9CBXMET",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-taskade",
+        "actionName": "task.create",
+        "pieceVersion": ""
+      }
+    },
+    {
+      "id": "user:01KSP9ZTEJ1NH002SFGHFVG5XX",
+      "type": "user/automation/action",
+      "enabled": true,
+      "approvalMode": "approve-required",
+      "config": {
+        "input": {},
+        "pieceName": "@taskade/automade-internalpiece-media",
+        "actionName": "web.search",
+        "pieceVersion": ""
+      }
+    }
+  ],
+  "publicPreferences": {
+    "canCopyKnowledge": false,
+    "mode": "chatbot"
+  },
+  "variables": {
+    "BDdYMD2bD6Lbj2RK": {
+      "id": "BDdYMD2bD6Lbj2RK",
+      "rank": "V",
+      "type": "string"
+    },
+    "wxttzES1J9R7QMVa": {
+      "id": "wxttzES1J9R7QMVa",
+      "rank": "k",
+      "type": "string"
+    }
+  },
+  "addToKnowledgeProjectVariables": [
+    {
+      "id": "BDdYMD2bD6Lbj2RK",
+      "type": "agent-template-variable-input-type"
+    },
+    {
+      "id": "wxttzES1J9R7QMVa",
+      "type": "agent-template-variable-input-type"
+    }
+  ]
+}

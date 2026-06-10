@@ -1,0 +1,666 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "f1000000-0000-0000-0000-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "SOP v3.0 — BDH Central Dashboard Reference"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "f1000000-0000-0000-0000-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "BDH Collective — System Architecture",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000011",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "VPS: Hostinger KVM 4 — Ubuntu 24.04 LTS — IP: 147.93.116.67 — 16 GB RAM",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000012",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "OpenClaw AI: https://[SUBDOMAIN].bcall.dev:8443",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000013",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Ollama models: smollm2:1.7b | qwen2.5:3b | deepseek-r1:1.5b | llama3.2:3b",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f1000000-0000-0000-0000-000000000020",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Critical Operating Rules",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000021",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "NEVER stop/remove the OpenClaw Docker container — depends on Hostinger-managed gateway at 127.0.0.1:18789",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000022",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "NEVER pipe raw external JSON to local models — always enforce JavaScript trim pass in n8n first",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000023",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "NEVER expose ports 11434 (Ollama), 5678 (n8n), 8000 (Zep) directly — all traffic via Nginx proxy + SSL",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000024",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "ALWAYS confirm each phase verified before proceeding to the next",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f1000000-0000-0000-0000-000000000030",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Zep Memory Rules (AAAK)",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000031",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Rule 1 — Write-back on completion: write summary/decision to Zep before closing session",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000032",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Rule 2 — Pre-task query: query Zep for historical context before starting known-entity tasks",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000033",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Rule 3 — Categories: brand_rules | client_notes | sop_references | tool_configs | learned_patterns | voice_ids",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000034",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "AAAK Compression: compress all L1 docs by up to 30x before Zep ingestion — applies to BUILD agent",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "bullet",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f1000000-0000-0000-0000-000000000040",
+            "text": {
+              "ops": [
+                {
+                  "insert": "n8n Safe JSON Trim Template",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000041",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Every pipeline fetching external data MUST include a JS Code node after HTTP Request:",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000042",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Remove image paths | Delete empty arrays | Truncate descriptions to 300 chars | Pass lean JSON to Qwen 2.5",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "f1000000-0000-0000-0000-000000000050",
+            "text": {
+              "ops": [
+                {
+                  "insert": "API Credentials Registry",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000051",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "NewsData.io — Free (200 req/day) — CREATE agent — content curation",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000052",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Open-Meteo — Free, no key — OPERATE agent — weather context",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000053",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Exchangerate.host — Free tier — MONITOR agent — currency indexing",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000054",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "REST Countries — Free, no key — MONITOR agent — localization",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000055",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Taskade API — existing account — ALL agents — logging and visualization",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000056",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Fusebase API — existing account — OPERATE agent — CRM contact ingestion",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f1000000-0000-0000-0000-000000000057",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Radaar API — existing account — PUBLISH agent — cross-brand publication",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "number",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📡"
+    }
+  }
+}
